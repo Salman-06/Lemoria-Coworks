@@ -24,7 +24,7 @@ export default function About() {
           </div>
           <div className="order-1 lg:order-2">
             <Image
-              src="https://placehold.co/600x500.png"
+              src="https://images.unsplash.com/photo-1527192491265-7e15c55b1ed2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxDb3dvcmtpbmd8ZW58MHx8fHwxNzU1MzQ0OTY4fDA&ixlib=rb-4.1.0&q=80&w=1080"
               alt="Team collaborating in a bright office"
               data-ai-hint="team collaboration office"
               width={600}
