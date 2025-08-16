@@ -6,7 +6,7 @@ export default function Hero() {
   return (
     <section className="relative h-[70vh] min-h-[500px] md:h-[80vh] w-full flex items-center justify-center text-white">
       <Image
-        src="https://placehold.co/1600x900.png"
+        src="https://images.unsplash.com/photo-1646215993316-c98f642303ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8RGVkaWNhdGVkJTIwZGVza3N8ZW58MHx8fHwxNzU1MzQ2Nzk2fDA&ixlib=rb-4.1.0&q=80&w=1080"
         alt="Modern office interior with large windows"
         data-ai-hint="modern office interior"
         layout="fill"
