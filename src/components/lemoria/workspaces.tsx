@@ -27,7 +27,7 @@ const workspaceData = [
     title: 'Private Cabins',
     description: 'Fully furnished cabins for startups and small teams.',
     image: {
-      src: 'https://placehold.co/600x400.png',
+      src: 'https://images.unsplash.com/photo-1564540574859-0dfb63985953?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxWSXJ0dWFsJTIwT2ZmaWNlfGVufDB8fHx8MTc1NTM0NTg3NHww&ixlib=rb-4.1.0&q=80&w=1080',
       hint: 'private office',
     },
     icon: Building,
@@ -36,7 +36,7 @@ const workspaceData = [
     title: 'Meeting Rooms',
     description: 'Professional spaces for client meetings, presentations, and brainstorming.',
     image: {
-      src: 'https://placehold.co/600x400.png',
+      src: 'https://images.unsplash.com/photo-1517502884422-41eaead166d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxNZWV0aW5nJTIwUm9vbXN8ZW58MHx8fHwxNzU1MzQ0OTI1fDA&ixlib=rb-4.1.0&q=80&w=1080',
       hint: 'meeting room',
     },
     icon: Handshake,
@@ -45,7 +45,7 @@ const workspaceData = [
     title: 'Virtual Office',
     description: 'Get a premium Coimbatore business address with mail handling services.',
     image: {
-      src: 'https://placehold.co/600x400.png',
+      src: 'https://images.unsplash.com/photo-1564540574859-0dfb63985953?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxWaXJ0dWFsJTIwT2ZmaWNlfGVufDB8fHx8MTc1NTM0NDkzNXww&ixlib=rb-4.1.0&q=80&w=1080',
       hint: 'office building reception',
     },
     icon: Briefcase,
@@ -54,7 +54,7 @@ const workspaceData = [
     title: 'Event Space',
     description: 'Host workshops, seminars, and networking events in our modern event hall.',
     image: {
-      src: 'https://placehold.co/600x400.png',
+      src: 'https://images.unsplash.com/photo-1528605105345-5344ea20e269?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxFdmVudCUyMFNwYWNlfGVufDB8fHx8MTc1NTM0NDk1MXww&ixlib=rb-4.1.0&q=80&w=1080',
       hint: 'conference hall',
     },
     icon: Landmark,
