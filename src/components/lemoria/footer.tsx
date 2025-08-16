@@ -1,5 +1,6 @@
 import Link from 'next/link';
-import { Briefcase, Twitter, Linkedin, Facebook } from 'lucide-react';
+import Image from 'next/image';
+import { Twitter, Linkedin, Facebook } from 'lucide-react';
 
 export default function Footer() {
   return (
@@ -7,8 +8,9 @@ export default function Footer() {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="flex flex-col md:flex-row justify-between items-center gap-8">
           <div className="flex items-center gap-2">
-            <Briefcase className="h-6 w-6 text-primary" />
-            <span className="text-xl font-bold font-headline text-foreground">Lemoria Hub</span>
+            <Link href="/">
+              <Image src="https://placehold.co/120x40.png" alt="Lemoria Logo" data-ai-hint="logo" width={120} height={40} />
+            </Link>
           </div>
           <p className="text-sm text-muted-foreground">
             &copy; {new Date().getFullYear()} Lemoria Hub. All rights reserved.
