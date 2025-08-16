@@ -19,7 +19,7 @@ const testimonials = [
     name: 'Maria Garcia',
     title: 'Remote Employee',
     quote: "Working from home was isolating. Lemoria provided the community and structure I was missing. The staff is incredibly friendly and helpful. Highly recommend!",
-    avatar: { src: 'https://placehold.co/100x100.png', hint: 'woman portrait professional' },
+    avatar: { src: 'https://images.unsplash.com/photo-1573165850883-9b0e18c44bd2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxJbmRpYW4lMjBXb21lbnxlbnwwfHx8fDE3NTUzNDY4Nzh8MA&ixlib=rb-4.1.0&q=80&w=1080', hint: 'woman portrait professional' },
   },
 ];
 
