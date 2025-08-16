@@ -7,13 +7,13 @@ const testimonials = [
     name: 'Sarah L.',
     title: 'Founder, Tech Startup',
     quote: "Lemoria Hub has been a game-changer for my team. The atmosphere is electric, the amenities are top-notch, and we've made so many valuable connections.",
-    avatar: { src: 'https://placehold.co/100x100.png', hint: 'woman portrait' },
+    avatar: { src: 'https://images.unsplash.com/photo-1591980896142-4e36328411ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxJbmRpYW4lMjBmZW1hbGV8ZW58MHx8fHwxNzU1MzQ2ODM4fDA&ixlib=rb-4.1.0&q=80&w=1080', hint: 'woman portrait' },
   },
   {
     name: 'David Chen',
     title: 'Freelance Designer',
     quote: "As a freelancer, I needed a space that was flexible and professional. Lemoria Hub is perfect. The high-speed internet is a lifesaver, and the coffee is amazing!",
-    avatar: { src: 'https://placehold.co/100x100.png', hint: 'man portrait' },
+    avatar: { src: 'https://images.unsplash.com/photo-1649433658557-54cf58577c68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxJbmRpYW4lMjBNZW58ZW58MHx8fHwxNzU1MzQ2ODYzfDA&ixlib=rb-4.1.0&q=80&w=1080', hint: 'man portrait' },
   },
   {
     name: 'Maria Garcia',
