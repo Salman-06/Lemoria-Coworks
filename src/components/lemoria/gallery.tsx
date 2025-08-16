@@ -9,7 +9,7 @@ import {
 } from '@/components/ui/carousel';
 
 const galleryImages = [
-  { src: 'https://placehold.co/800x600.png', alt: 'Collaborative workspace', hint: 'collaborative workspace' },
+  { src: 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxOXx8Q293b3JraW5nfGVufDB8fHx8MTc1NTM0NDk2OHww&ixlib=rb-4.1.0&q=80&w=1080', alt: 'Collaborative workspace', hint: 'collaborative workspace' },
   { src: 'https://placehold.co/800x600.png', alt: 'Modern meeting room', hint: 'modern meeting room' },
   { src: 'https://placehold.co/800x600.png', alt: 'Lounge area', hint: 'lounge area' },
   { src: 'https://placehold.co/800x600.png', alt: 'Focus pods', hint: 'focus pods' },
