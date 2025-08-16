@@ -16,14 +16,18 @@ export default function Map() {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
           <div className="lg:col-span-2">
             <Card className="overflow-hidden">
-                <Image
-                  src="https://placehold.co/1200x600.png"
-                  alt="Map to Lemoria Hub in Coimbatore"
-                  data-ai-hint="Coimbatore city map"
-                  width={1200}
-                  height={600}
-                  className="w-full h-auto object-cover"
-                />
+               <div className="aspect-video">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125323.01832446738!2d76.88214256865234!3d11.01422409748641!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba859af2f971cb5%3A0x2fc1c85e283edc69!2sCoimbatore%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1678273752531!5m2!1sen!2sin"
+                  width="100%"
+                  height="100%"
+                  style={{ border: 0 }}
+                  allowFullScreen={true}
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="Google Map of Coimbatore"
+                ></iframe>
+              </div>
             </Card>
           </div>
           <div className="lg:col-span-1">
@@ -39,7 +43,7 @@ export default function Map() {
                   India
                 </p>
                 <a 
-                  href="https://maps.google.com" 
+                  href="https://www.google.com/maps/place/Coimbatore,+Tamil+Nadu,+India" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="w-full"
