@@ -12,7 +12,7 @@ const galleryImages = [
   { src: 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxOXx8Q293b3JraW5nfGVufDB8fHx8MTc1NTM0NDk2OHww&ixlib=rb-4.1.0&q=80&w=1080', alt: 'Collaborative workspace', hint: 'collaborative workspace' },
   { src: 'https://images.unsplash.com/photo-1523908511403-7fc7b25592f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxDb3dvcmtpbmd8ZW58MHx8fHwxNzU1MzQ0OTY4fDA&ixlib=rb-4.1.0&q=80&w=1080', alt: 'Modern meeting room', hint: 'modern meeting room' },
   { src: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxWaXJ0dWFsJTIwT2ZmaWNlfGVufDB8fHx8MTc1NTM0NDkzNXww&ixlib=rb-4.1.0&q=80&w=1080', alt: 'Lounge area', hint: 'lounge area' },
-  { src: 'https://placehold.co/800x600.png', alt: 'Focus pods', hint: 'focus pods' },
+  { src: 'https://images.unsplash.com/photo-1582653291997-079a1c04e5a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxNZWV0aW5nJTIwUm9vbXxlbnwwfHx8fDE3NTUzNDY2NDF8MA&ixlib=rb-4.1.0&q=80&w=1080', alt: 'Focus pods', hint: 'focus pods' },
   { src: 'https://placehold.co/800x600.png', alt: 'Kitchen and coffee bar', hint: 'office kitchen' },
 ];
 
