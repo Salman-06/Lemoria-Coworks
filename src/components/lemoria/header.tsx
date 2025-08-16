@@ -7,8 +7,10 @@ import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 
 const navLinks = [
-  { href: '#workspaces', label: 'Workspaces' },
+  { href: '#about', label: 'About' },
+  { href: '#services', label: 'Services' },
   { href: '#amenities', label: 'Amenities' },
+  { href: '#plans', label: 'Plans' },
   { href: '#testimonials', label: 'Testimonials' },
   { href: '#booking', label: 'Contact' },
 ];
@@ -21,7 +23,7 @@ export default function Header() {
       <div className="container mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link href="/" className="flex items-center gap-2">
           <Briefcase className="h-6 w-6 text-primary" />
-          <span className="text-xl font-bold font-headline text-foreground">Lemoria Hub</span>
+          <span className="text-xl font-bold font-headline text-foreground">Lemoria</span>
         </Link>
         <nav className="hidden items-center gap-6 md:flex">
           {navLinks.map((link) => (
@@ -36,7 +38,7 @@ export default function Header() {
         </nav>
         <div className="flex items-center gap-4">
            <Link href="#booking">
-             <Button className="hidden md:flex">Book Now</Button>
+             <Button className="hidden md:flex">Book Free Trial</Button>
            </Link>
           <div className="md:hidden">
             <Sheet open={isMenuOpen} onOpenChange={setIsMenuOpen}>
@@ -50,7 +52,7 @@ export default function Header() {
                 <div className="flex flex-col gap-6 p-6">
                   <Link href="/" className="flex items-center gap-2 mb-4" onClick={() => setIsMenuOpen(false)}>
                     <Briefcase className="h-6 w-6 text-primary" />
-                    <span className="text-xl font-bold font-headline">Lemoria Hub</span>
+                    <span className="text-xl font-bold font-headline">Lemoria</span>
                   </Link>
                   <nav className="flex flex-col gap-4">
                     {navLinks.map((link) => (
@@ -65,7 +67,7 @@ export default function Header() {
                     ))}
                   </nav>
                   <Link href="#booking" onClick={() => setIsMenuOpen(false)}>
-                    <Button className="w-full mt-4">Book Now</Button>
+                    <Button className="w-full mt-4">Book Free Trial</Button>
                   </Link>
                 </div>
               </SheetContent>

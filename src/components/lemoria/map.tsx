@@ -5,12 +5,12 @@ import { Button } from '@/components/ui/button';
 
 export default function Map() {
   return (
-    <section id="map" className="py-16 sm:py-24 bg-secondary">
+    <section id="location" className="py-16 sm:py-24 bg-secondary">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Visit Us</h2>
-          <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            We're conveniently located in the heart of the business district.
+          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Located in the Prime Hub of Coimbatore</h2>
+          <p className="mt-4 max-w-3xl mx-auto text-lg text-muted-foreground">
+            Lemoria Coworking Space is strategically situated with easy access to IT parks, business centers, and major transport routes. Whether you’re commuting from the city or outskirts, our location keeps you connected and convenient.
           </p>
         </div>
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
@@ -18,8 +18,8 @@ export default function Map() {
             <Card className="overflow-hidden">
                 <Image
                   src="https://placehold.co/1200x600.png"
-                  alt="Map to Lemoria Hub"
-                  data-ai-hint="city map location"
+                  alt="Map to Lemoria Hub in Coimbatore"
+                  data-ai-hint="Coimbatore city map"
                   width={1200}
                   height={600}
                   className="w-full h-auto object-cover"
@@ -35,8 +35,8 @@ export default function Map() {
                 </div>
                 <p className="text-muted-foreground">
                   123 Innovation Drive<br />
-                  Metropolis, ST 12345<br />
-                  United States
+                  Coimbatore, Tamil Nadu 641028<br />
+                  India
                 </p>
                 <a 
                   href="https://maps.google.com" 

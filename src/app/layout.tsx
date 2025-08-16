@@ -3,8 +3,8 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'Lemoria Hub - Modern Coworking Spaces',
-  description: 'Flexible and inspiring coworking spaces designed for productivity and collaboration.',
+  title: 'Lemoria Coworking Space - Coimbatore',
+  description: 'Flexible and inspiring coworking spaces in Coimbatore designed for productivity and collaboration.',
 };
 
 export default function RootLayout({
