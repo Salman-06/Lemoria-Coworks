@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-center gap-8">
           <div className="flex items-center gap-2">
             <Link href="/">
-              <Image src="https://placehold.co/120x40.png" alt="Lemoria Logo" data-ai-hint="logo" width={120} height={40} />
+              <Image src="/logo1.png" alt="Lemoria Logo" data-ai-hint="logo" width={120} height={40} />
             </Link>
           </div>
           <p className="text-sm text-muted-foreground">
