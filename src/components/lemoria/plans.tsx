@@ -6,37 +6,37 @@ import { Check } from 'lucide-react';
 const plansData = [
   {
     title: 'Day Pass',
-    price: '₹399',
+    price: 'Indian Rupee 399',
     period: '/day',
     description: 'Perfect for a single day of productive work.',
   },
   {
     title: 'Hot Desk',
-    price: '₹4,999',
+    price: 'Indian Rupee 4,999',
     period: '/month',
     description: 'Flexible access to any available desk.',
   },
   {
     title: 'Dedicated Desk',
-    price: '₹6,999',
+    price: 'Indian Rupee 6,999',
     period: '/month',
     description: 'Your own personal desk in a shared space.',
   },
   {
     title: 'Private Cabin',
-    price: '₹14,999',
+    price: 'Indian Rupee 14,999',
     period: '/month',
     description: 'For teams seeking focus and privacy.',
   },
    {
     title: 'Meeting Room',
-    price: '₹499',
+    price: 'Indian Rupee 499',
     period: '/hour',
     description: 'For professional meetings and presentations.',
   },
    {
     title: 'Virtual Office',
-    price: '₹999',
+    price: 'Indian Rupee 999',
     period: '/month',
     description: 'A premium business address and mail handling.',
   },
