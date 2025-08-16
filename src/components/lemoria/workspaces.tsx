@@ -9,7 +9,7 @@ const workspaceData = [
     title: 'Hot Desks',
     description: 'Perfect for freelancers and digital nomads who want flexibility.',
     image: {
-      src: 'https://placehold.co/600x400.png',
+      src: 'https://images.unsplash.com/photo-1667430806405-70ef5bc4970f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNnx8SG90JTIwRGVza3N8ZW58MHx8fHwxNzU1MzQ0ODAyfDA&ixlib=rb-4.1.0&q=80&w=1080',
       hint: 'open workspace',
     },
     icon: Users,
@@ -18,7 +18,7 @@ const workspaceData = [
     title: 'Dedicated Desks',
     description: 'Your personal desk in a shared environment.',
     image: {
-      src: 'https://placehold.co/600x400.png',
+      src: 'https://images.unsplash.com/photo-1699831112447-9c8c803f584b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxEZWRpY2F0ZWQlMjBEZXNrc3xlbnwwfHx8fDE3NTUzNDQ4MTh8MA&ixlib=rb-4.1.0&q=80&w=1080',
       hint: 'shared desk',
     },
     icon: Armchair,
